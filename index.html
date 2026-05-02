@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aix Bike Repair — Atelier vélo Aix-en-Provence</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;color:#e2e4e7;background:#08090a;display:flex;min-height:100vh}
+.sidebar{width:260px;background:#0f1011;border-right:1px solid rgba(255,255,255,.06);padding:32px 24px;display:flex;flex-direction:column;position:fixed;height:100vh}
+.sidebar .logo{font-weight:700;font-size:18px;color:#f7f8f8;margin-bottom:8px;letter-spacing:-.3px}
+.sidebar .status{font-size:11px;color:#10b981;margin-bottom:40px}
+.sidebar a{display:block;color:#8a8f98;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:6px;margin-bottom:2px;transition:.15s}
+.sidebar a:hover{background:rgba(255,255,255,.04);color:#f7f8f8}
+.sidebar a.active{background:rgba(94,106,210,.15);color:#828fff}
+.main{margin-left:260px;flex:1;padding:40px 48px;max-width:900px}
+h1{font-size:36px;font-weight:700;letter-spacing:-1px;color:#f7f8f8;margin-bottom:8px}
+.sub{color:#8a8f98;font-size:15px;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:48px}
+.card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:22px}
+.card h3{font-size:14px;font-weight:600;color:#f7f8f8;margin-bottom:6px}
+.card p{font-size:13px;color:#8a8f98;line-height:1.5}
+.card .tag{display:inline-block;margin-top:10px;font-size:11px;color:#828fff;background:rgba(94,106,210,.12);padding:3px 10px;border-radius:4px}
+.table{width:100%;border-collapse:collapse;margin-top:16px}
+.table th,.table td{padding:14px 16px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06);font-size:14px}
+.table th{color:#62666d;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.table td{color:#d0d6e0}
+.table tr:hover{background:rgba(255,255,255,.02)}
+.open{color:#10b981}.closed{color:#ea4335}
+.section-title{font-size:13px;color:#62666d;text-transform:uppercase;letter-spacing:1px;margin:40px 0 16px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.contact-card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:20px}
+.contact-card h4{font-size:13px;color:#62666d;margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px}
+.contact-card p{font-size:15px;color:#f7f8f8}
+@media(max-width:900px){body{flex-direction:column}.sidebar{width:100%;position:relative;height:auto;border-right:none;border-bottom:1px solid rgba(255,255,255,.06);padding:20px}.main{margin-left:0;padding:24px}.cards{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<aside class="sidebar"><div class="logo">Aix Bike Repair</div><div class="status">● Ouvert aujourd'hui</div>
+<nav><a href="#services" class="active">Prestations</a><a href="#occasion">Vélos d'occasion</a><a href="#horaires">Horaires</a><a href="#contact">Contact</a></nav></aside>
+<main class="main">
+<h1>Votre vélo mérite un vrai atelier.</h1>
+<p class="sub">Réparation, entretien et vente de vélos d'occasion révisés à Aix-en-Provence.</p>
+<div class="cards" id="services">
+<div class="card"><h3>Réparation express</h3><p>Chambre à air, patins de frein, chaîne. Petites réparations sous la journée.</p><div class="tag">À partir de 12 €</div></div>
+<div class="card"><h3>Révision standard</h3><p>Réglage freins et dérailleur, graissage chaîne, vérification roulements.</p><div class="tag">59 €</div></div>
+<div class="card"><h3>Révision complète</h3><p>Démontage partiel, nettoyage, remplacement câbles et gaines. Comme neuf.</p><div class="tag">129 €</div></div>
+<div class="card"><h3>Roues sur mesure</h3><p>Montage personnalisé : choix jantes, moyeux, rayons. Tension optimisée.</p><div class="tag">Sur devis</div></div>
+<div class="card"><h3>Entretien annuel</h3><p>Deux révisions/an, prioritaire, -10% sur les pièces.</p><div class="tag">99 € / an</div></div>
+<div class="card"><h3>Conversion électrique</h3><p>Kit moteur sur votre vélo existant. Pose propre, garantie 2 ans.</p><div class="tag">Sur devis</div></div>
+</div>
+<div class="section-title" id="horaires">Horaires d'ouverture</div>
+<table class="table">
+<tr><th>Jour</th><th>Horaires</th><th>Statut</th></tr>
+<tr><td>Lundi</td><td>9h00 – 12h30, 14h00 – 18h30</td><td class="open">Ouvert</td></tr>
+<tr><td>Mardi</td><td>9h00 – 12h30, 14h00 – 18h30</td><td class="open">Ouvert</td></tr>
+<tr><td>Mercredi</td><td>9h00 – 12h30, 14h00 – 18h30</td><td class="open">Ouvert</td></tr>
+<tr><td>Jeudi</td><td>9h00 – 12h30, 14h00 – 18h30</td><td class="open">Ouvert</td></tr>
+<tr><td>Vendredi</td><td>9h00 – 12h30, 14h00 – 18h30</td><td class="open">Ouvert</td></tr>
+<tr><td>Samedi</td><td>9h00 – 12h30, 14h00 – 17h00</td><td class="open">Ouvert</td></tr>
+<tr><td>Dimanche</td><td>Fermé</td><td class="closed">Fermé</td></tr>
+</table>
+<div class="section-title" id="contact">Contact</div>
+<div class="contact-grid">
+<div class="contact-card"><h4>Adresse</h4><p>7 Avenue Victor Hugo<br>13100 Aix-en-Provence</p></div>
+<div class="contact-card"><h4>Téléphone</h4><p>04 42 91 23 56</p></div>
+<div class="contact-card"><h4>Email</h4><p>atelier@aixbikerepair.fr</p></div>
+</div>
+</main>
+</body></html>
